@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="shopify-api-key" content="ba15ca7316970a1bea93dc15db542391">
+  <title>PSC Admin</title>
+  <script src="https://cdn.shopify.com/shopifycloud/app-bridge.js"></script>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="app" class="app">
+    <header class="top">
+      <div class="top__brand"><span class="top__logo">PSC</span><div><strong>PSC Admin</strong><small id="shop-name">Chargement…</small></div></div>
+      <nav class="tabs" id="tabs" aria-label="Navigation">
+        <a href="#/" data-tab="home">Accueil</a>
+        <a href="#/orders" data-tab="orders">Commandes</a>
+        <a href="#/customers" data-tab="customers">Clients</a>
+        <a href="#/sav" data-tab="sav">SAV <span class="badge" id="sav-badge" hidden>0</span></a>
+        <a href="#/sales" data-tab="sales">Ventes</a>
+        <a href="#/analytics" data-tab="analytics">Analytics</a>
+        <a href="#/settings" data-tab="settings">Réglages</a>
+      </nav>
+      <div class="top__act">
+        <span class="sync" id="sync" aria-live="polite"></span>
+        <button class="btn btn--sm" id="refresh" type="button">Actualiser</button>
+      </div>
+    </header>
+    <div id="banners"></div>
+    <main id="view" class="view" tabindex="-1"><div class="loading"><div class="spin"></div><p>Chargement de vos données…</p></div></main>
+  </div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
